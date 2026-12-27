@@ -10,18 +10,15 @@ I am a Computer Science and Engineering student in Bangladesh. I plan, build and
 
 ## Projects
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[Scopeline](https://github.com/shahriyar-nabil/scopeline)** | CRM for software teams, from first enquiry to paid invoice | Next.js, Supabase |
-| **[GitDrive](https://github.com/shahriyar-nabil/gitdrive)** | Document drive stored in your own private GitHub repository | Next.js, SQLite |
-| **[CodeShare](https://github.com/shahriyar-nabil/codeshare)** | Code sharing with links that expire after one hour | Next.js, SQLite |
-| **[Cover&nbsp;Page&nbsp;Maker](https://github.com/shahriyar-nabil/puc-cover-page)** | Report cover pages for Premier University students ([live](https://puc-cover.pages.dev)) | React, Vite |
+See all my projects on [my portfolio](https://shahriyar-nabil.pages.dev/work), or browse the pinned repositories below.
 
 ## Tools
 
+<p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript" height="24">
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square" alt="React" height="24">
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square" alt="Next.js" height="24">
 <img src="https://img.shields.io/badge/Tailwind_CSS-0E7490?style=flat-square" alt="Tailwind_CSS" height="24">
 <img src="https://img.shields.io/badge/Supabase-1F6F4A?style=flat-square" alt="Supabase" height="24">
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" height="24">
+</p>
