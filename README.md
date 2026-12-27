@@ -17,13 +17,13 @@ I plan, build and test web apps, websites and Windows desktop apps using AI codi
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shahriyar-nabil/scopeline"><img src="https://raw.githubusercontent.com/shahriyar-nabil/scopeline/HEAD/docs/images/banner.png" alt="Scopeline" width="100%"></a>
+<a href="https://github.com/shahriyar-nabil/scopeline"><img src="https://kiqbyfeprhtfxbbnsryt.supabase.co/storage/v1/object/public/portfolio-media/projects/scopeline/scopeline-cover-github-f0519c77.webp" alt="Scopeline" width="100%"></a>
 <h3><a href="https://github.com/shahriyar-nabil/scopeline">Scopeline</a></h3>
 <p>CRM for teams that build software, from first enquiry to paid invoice.</p>
 <p><sub>Next.js · TypeScript · Supabase</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shahriyar-nabil/gitdrive"><img src="https://raw.githubusercontent.com/shahriyar-nabil/gitdrive/HEAD/docs/banner.svg" alt="GitDrive" width="100%"></a>
+<a href="https://github.com/shahriyar-nabil/gitdrive"><img src="https://kiqbyfeprhtfxbbnsryt.supabase.co/storage/v1/object/public/portfolio-media/projects/gitdrive/gitdrive-banner-2eaa3f82.png" alt="GitDrive" width="100%"></a>
 <h3><a href="https://github.com/shahriyar-nabil/gitdrive">GitDrive</a></h3>
 <p>Self-hosted document drive that stores files in your own private GitHub repository.</p>
 <p><sub>Next.js · TypeScript · SQLite</sub></p>
@@ -37,7 +37,7 @@ I plan, build and test web apps, websites and Windows desktop apps using AI codi
 <p><sub>Next.js · TypeScript · SQLite</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shahriyar-nabil/puc-cover-page"><img src="https://raw.githubusercontent.com/shahriyar-nabil/puc-cover-page/HEAD/docs/cover.png" alt="PUC Cover Page Maker" width="100%"></a>
+<a href="https://github.com/shahriyar-nabil/puc-cover-page"><img src="https://kiqbyfeprhtfxbbnsryt.supabase.co/storage/v1/object/public/portfolio-media/projects/puc-cover-page/puc-cover-page-cover.webp" alt="PUC Cover Page Maker" width="100%"></a>
 <h3><a href="https://github.com/shahriyar-nabil/puc-cover-page">PUC Cover Page Maker</a></h3>
 <p>Print-ready report cover pages for Premier University Chittagong students. <a href="https://puc-cover.pages.dev">Try it live</a>.</p>
 <p><sub>React · Vite · JavaScript</sub></p>
