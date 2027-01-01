@@ -4,7 +4,7 @@ I am a Computer Science and Engineering student in Bangladesh. I plan, build and
 
 <p>
 <a href="https://shahriyar-nabil.pages.dev"><img src="https://img.shields.io/badge/Portfolio-F07843?style=flat-square&logoColor=white" alt="Portfolio" height="26"></a>
-<a href="https://www.linkedin.com/in/shahriyar-nabil-541725316/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" height="26"></a>
+<a href="https://www.linkedin.com/in/shahriyar-nabil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" height="26"></a>
 <a href="mailto:contact.shahriyar.nabil@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&logoColor=white" alt="Email" height="26"></a>
 </p>
 
